@@ -1,0 +1,17 @@
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\bin\Debug\net9.0\Projeto_04_Metodos.exe
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\bin\Debug\net9.0\Projeto_04_Metodos.deps.json
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\bin\Debug\net9.0\Projeto_04_Metodos.runtimeconfig.json
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\bin\Debug\net9.0\Projeto_04_Metodos.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\bin\Debug\net9.0\Projeto_04_Metodos.pdb
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\Projeto_04_Metodos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\Projeto_04_Metodos.AssemblyInfoInputs.cache
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\Projeto_04_Metodos.AssemblyInfo.cs
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\Projeto_04_Metodos.csproj.CoreCompileInputs.cache
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\Projeto_04_Metodos.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\refint\Projeto_04_Metodos.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\Projeto_04_Metodos.pdb
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\Projeto_04_Metodos.genruntimeconfig.cache
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\ref\Projeto_04_Metodos.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\Projeto_04_Metodos.csproj.AssemblyReference.cache
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_04_Metodos\obj\Debug\net9.0\Projeto_.E7DF95CA.Up2Date

@@ -1,0 +1,14 @@
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\bin\Debug\net9.0\Prova_01.exe
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\bin\Debug\net9.0\Prova_01.deps.json
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\bin\Debug\net9.0\Prova_01.runtimeconfig.json
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\bin\Debug\net9.0\Prova_01.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\bin\Debug\net9.0\Prova_01.pdb
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\obj\Debug\net9.0\Prova_01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\obj\Debug\net9.0\Prova_01.AssemblyInfoInputs.cache
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\obj\Debug\net9.0\Prova_01.AssemblyInfo.cs
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\obj\Debug\net9.0\Prova_01.csproj.CoreCompileInputs.cache
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\obj\Debug\net9.0\Prova_01.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\obj\Debug\net9.0\refint\Prova_01.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\obj\Debug\net9.0\Prova_01.pdb
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\obj\Debug\net9.0\Prova_01.genruntimeconfig.cache
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Prova_01\obj\Debug\net9.0\ref\Prova_01.dll

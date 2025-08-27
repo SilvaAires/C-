@@ -1,0 +1,10 @@
+Primeiro
+Segundo
+Terceiro
+Nome: Maria, Idade: 25
+Nome: José, Idade: 22
+Nome: Ana, Idade: 28
+Primeiro
+Segundo
+Terceiro
+Nome: Maria, Idade: 25Nome: José, Idade: 22Nome: Ana, Idade: 28

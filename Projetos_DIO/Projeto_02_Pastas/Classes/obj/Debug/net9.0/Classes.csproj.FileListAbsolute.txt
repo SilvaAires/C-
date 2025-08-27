@@ -1,0 +1,11 @@
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\bin\Debug\net9.0\Classes.deps.json
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\bin\Debug\net9.0\Classes.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\bin\Debug\net9.0\Classes.pdb
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\obj\Debug\net9.0\Classes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\obj\Debug\net9.0\Classes.AssemblyInfoInputs.cache
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\obj\Debug\net9.0\Classes.AssemblyInfo.cs
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\obj\Debug\net9.0\Classes.csproj.CoreCompileInputs.cache
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\obj\Debug\net9.0\Classes.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\obj\Debug\net9.0\refint\Classes.dll
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\obj\Debug\net9.0\Classes.pdb
+C:\Users\thiago.aires\Desktop\Projeto C\Projetos_DIO\Projeto_02_Pastas\Classes\obj\Debug\net9.0\ref\Classes.dll
